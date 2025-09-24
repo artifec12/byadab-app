@@ -1,11 +1,11 @@
-import "dotenv/config";
+import 'dotenv/config';
 
-import express from "express";
+import express from 'express';
 
 const app = express();
 
-app.get("/", (req, res) => res.send("Hey Server"));
+app.get('/', (req, res) => res.send('Hey Server'));
 
 app.listen(3000, () => {
-  console.log("http://localhost:3000");
+    console.log('http://localhost:3000');
 });
